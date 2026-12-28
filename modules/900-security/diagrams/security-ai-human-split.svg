@@ -1,0 +1,55 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif">
+  <rect width="720" height="400" fill="#f8f9fa" rx="10"/>
+
+  <!-- Header bar -->
+  <rect x="0" y="0" width="720" height="48" rx="10" fill="#1a1a2e"/>
+  <rect x="0" y="36" width="720" height="12" fill="#1a1a2e"/>
+  <text x="360" y="29" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff" letter-spacing="0.3">Security Work: What AI Handles vs. What Humans Must Own</text>
+
+  <!-- AI column -->
+  <rect x="20" y="60" width="320" height="40" rx="6" fill="#1d5f8a"/>
+  <text x="180" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">🤖  AI drafts and accelerates</text>
+
+  <!-- Human column -->
+  <rect x="380" y="60" width="320" height="40" rx="6" fill="#7a4a1e"/>
+  <text x="540" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">👤  Humans decide and own</text>
+
+  <!-- AI items (4 rows) -->
+  <rect x="20" y="110" width="320" height="56" rx="5" fill="#eaf4fc" stroke="#5b9ec9" stroke-width="1.5"/>
+  <text x="40" y="132" font-size="11" font-weight="600" fill="#1d5f8a">Threat enumeration from the architect's map</text>
+  <text x="40" y="150" font-size="10" fill="#4a7fa0">Drafts the classical + AI checklist (OWASP LLM Top 10)</text>
+
+  <rect x="20" y="176" width="320" height="56" rx="5" fill="#eaf4fc" stroke="#5b9ec9" stroke-width="1.5"/>
+  <text x="40" y="198" font-size="11" font-weight="600" fill="#1d5f8a">Initial Likelihood × Impact scoring</text>
+  <text x="40" y="216" font-size="10" fill="#4a7fa0">Proposes 1–5 scores with rationale; you validate</text>
+
+  <rect x="20" y="242" width="320" height="56" rx="5" fill="#eaf4fc" stroke="#5b9ec9" stroke-width="1.5"/>
+  <text x="40" y="264" font-size="11" font-weight="600" fill="#1d5f8a">Control suggestions per threat</text>
+  <text x="40" y="282" font-size="10" fill="#4a7fa0">Proposes preventive / detective / responsive options</text>
+
+  <rect x="20" y="308" width="320" height="56" rx="5" fill="#eaf4fc" stroke="#5b9ec9" stroke-width="1.5"/>
+  <text x="40" y="330" font-size="11" font-weight="600" fill="#1d5f8a">Bypass-case test drafts</text>
+  <text x="40" y="348" font-size="10" fill="#4a7fa0">Drafts test cases; an agent runs a repo security review</text>
+
+  <!-- Human items (3 rows) -->
+  <rect x="380" y="110" width="320" height="78" rx="5" fill="#fdf0e8" stroke="#c9956a" stroke-width="1.5"/>
+  <text x="400" y="134" font-size="11" font-weight="600" fill="#7a4a1e">Residual-risk acceptance</text>
+  <text x="400" y="152" font-size="10" fill="#a0704a">Named owner + expiry date + triggers + approver.</text>
+  <text x="400" y="168" font-size="10" fill="#a0704a">Missing one field means the decision is deferred.</text>
+
+  <rect x="380" y="198" width="320" height="78" rx="5" fill="#fdf0e8" stroke="#c9956a" stroke-width="1.5"/>
+  <text x="400" y="222" font-size="11" font-weight="600" fill="#7a4a1e">Kill-switch ownership and operation</text>
+  <text x="400" y="240" font-size="10" fill="#a0704a">A named person reachable at 03:00; out-of-band.</text>
+  <text x="400" y="256" font-size="10" fill="#a0704a">Tested on the project’s risk-based cadence.</text>
+
+  <rect x="380" y="286" width="320" height="78" rx="5" fill="#fdf0e8" stroke="#c9956a" stroke-width="1.5"/>
+  <text x="400" y="310" font-size="11" font-weight="600" fill="#7a4a1e">The compliance determination</text>
+  <text x="400" y="328" font-size="10" fill="#a0704a">e.g. the EU AI Act tier — a legal call</text>
+  <text x="400" y="344" font-size="10" fill="#a0704a">a qualified person certifies; AI may prepare the analysis</text>
+
+  <!-- Divider -->
+  <line x1="360" y1="55" x2="360" y2="380" stroke="#ccc" stroke-width="1" stroke-dasharray="5 3"/>
+
+  <!-- Footer -->
+  <text x="360" y="392" text-anchor="middle" font-size="9.5" fill="#888">AI accelerates the first pass. Humans keep the decisions.</text>
+</svg>

@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Write(.tutor/**)",
+      "Edit(.tutor/**)",
+      "Bash(mkdir:*)",
+      "Bash(bash tutor/scripts/update.sh)",
+      "Bash(bash tutor/scripts/check-freshness.sh)",
+      "Bash(bash tutor/visuals/validate-svg.sh:*)",
+      "Bash(python3 tutor/visuals/build-deck.py:*)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR\"/tutor/scripts/check-freshness.sh"
+          }
+        ]
+      },
+      {
+        "matcher": "resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR\"/tutor/scripts/check-freshness.sh"
+          }
+        ]
+      }
+    ]
+  },
+  "model": "sonnet"
+}

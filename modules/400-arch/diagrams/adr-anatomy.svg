@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="system-ui,sans-serif" font-size="12">
+  <rect width="960" height="470" fill="#fafafa" rx="8"/>
+
+  <text x="480" y="28" text-anchor="middle" font-size="14" font-weight="600" fill="#333">Anatomy of a governed, agent-readable ADR — lifecycle fields wrap the decision content</text>
+
+  <!-- Artifact panel -->
+  <rect x="24" y="50" width="500" height="410" fill="#f0f0f0" stroke="#ccc" rx="6"/>
+  <text x="40" y="74" font-size="11" font-weight="600" fill="#333">ADR-007: Use Kafka for all event streaming</text>
+  <line x1="36" y1="84" x2="512" y2="84" stroke="#ddd" stroke-width="1"/>
+
+  <!-- Governance / lifecycle band -->
+  <rect x="34" y="92" width="480" height="110" fill="#eef5fc" stroke="#cde1f0" rx="4"/>
+  <text x="44" y="112" font-size="10" font-weight="600" fill="#1d5f8a">Status</text>
+  <text x="190" y="112" font-size="10" fill="#555">Accepted · proposed → accepted → revoked; or → rejected</text>
+  <text x="44" y="136" font-size="10" font-weight="600" fill="#1d5f8a">Owner</text>
+  <text x="190" y="136" font-size="10" fill="#555">Architecture team</text>
+  <text x="44" y="160" font-size="10" font-weight="600" fill="#1d5f8a">Source &amp; Freshness</text>
+  <text x="190" y="160" font-size="10" fill="#555">approved review · last reviewed YYYY-MM-DD</text>
+  <text x="44" y="184" font-size="10" font-weight="600" fill="#1d5f8a">Review Trigger</text>
+  <text x="190" y="184" font-size="10" fill="#555">event volume, replay, platform, or broker change</text>
+
+  <!-- Decision content -->
+  <text x="44" y="224" font-size="10" font-weight="600" fill="#1d5f8a">Decision</text>
+  <text x="190" y="224" font-size="10" fill="#555">Use Apache Kafka for all event publishing.</text>
+  <text x="44" y="250" font-size="10" font-weight="600" fill="#1d5f8a">Alternatives Considered</text>
+  <text x="56" y="268" font-size="10" fill="#555">· RabbitMQ — a second broker without a justifying requirement</text>
+  <text x="56" y="284" font-size="10" fill="#555">· AWS SQS — cloud-specific op conflicts with multi-cloud strategy</text>
+  <text x="44" y="310" font-size="10" font-weight="600" fill="#1d5f8a">Consequences</text>
+  <text x="190" y="310" font-size="10" fill="#555">+ proven at scale     − operational complexity</text>
+
+  <!-- Agent-Readable Summary highlight (inside panel) -->
+  <rect x="34" y="326" width="480" height="120" fill="#e6f4e9" stroke="#4a9e58" rx="4"/>
+  <text x="46" y="348" font-size="11" font-weight="600" fill="#1e6b2a">Agent-Readable Summary</text>
+  <text x="46" y="370" font-size="10" fill="#333">All event publishing uses Kafka. Do not introduce</text>
+  <text x="46" y="386" font-size="10" fill="#333">alternative message brokers. Resolve the approved</text>
+  <text x="46" y="402" font-size="10" fill="#333">shared Kafka service through platform configuration.</text>
+  <text x="46" y="428" font-size="9" fill="#4a9e58">↑ written so an AI tool can parse and apply it</text>
+
+  <!-- Right group 1: lifecycle & governance -->
+  <rect x="548" y="92" width="392" height="110" fill="#eef5fc" stroke="#cde1f0" rx="4"/>
+  <circle cx="524" cy="147" r="2" fill="#5b9ec9"/>
+  <line x1="524" y1="147" x2="548" y2="147" stroke="#5b9ec9" stroke-width="1"/>
+  <text x="560" y="112" font-size="11" font-weight="600" fill="#1d5f8a">Lifecycle &amp; governance — wrap the decision</text>
+  <text x="560" y="132" font-size="10" fill="#333">▸ Owner — accountable role or person</text>
+  <text x="560" y="150" font-size="10" fill="#333">▸ Source &amp; Freshness — evidence + last_reviewed</text>
+  <text x="560" y="168" font-size="10" fill="#333">▸ Status — proposed → accepted → revoked; or → rejected</text>
+  <text x="560" y="186" font-size="10" fill="#333">▸ Review Trigger — event that forces re-validation</text>
+
+  <!-- Right group 2: decision content -->
+  <circle cx="524" cy="255" r="2" fill="#999"/>
+  <line x1="524" y1="255" x2="548" y2="255" stroke="#999" stroke-width="1"/>
+  <text x="560" y="228" font-size="11" font-weight="600" fill="#333">Decision content</text>
+  <text x="560" y="248" font-size="10.5" fill="#555">▸ Decision — what was decided</text>
+  <text x="560" y="266" font-size="10.5" fill="#555">▸ Alternatives — what was rejected, and why</text>
+  <text x="560" y="284" font-size="10.5" fill="#555">▸ Consequences — the trade-off accepted</text>
+
+  <!-- Right group 3: the course addition -->
+  <rect x="548" y="326" width="392" height="120" fill="#e6f4e9" stroke="#4a9e58" rx="4"/>
+  <circle cx="524" cy="386" r="2" fill="#4a9e58"/>
+  <line x1="524" y1="386" x2="548" y2="386" stroke="#4a9e58" stroke-width="1"/>
+  <text x="560" y="348" font-size="11" font-weight="600" fill="#1e6b2a">+ The one course addition</text>
+  <text x="560" y="370" font-size="10.5" fill="#333">The Agent-Readable Summary turns a "document</text>
+  <text x="560" y="386" font-size="10.5" fill="#333">for humans" into a constraint an AI tool parses</text>
+  <text x="560" y="402" font-size="10.5" fill="#333">and applies — so a coding agent stops re-proposing</text>
+  <text x="560" y="418" font-size="10.5" fill="#333">options the team already rejected.</text>
+</svg>

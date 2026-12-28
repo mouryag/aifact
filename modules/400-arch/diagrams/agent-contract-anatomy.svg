@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="system-ui,sans-serif" font-size="12">
+  <rect width="960" height="440" fill="#fafafa" rx="8"/>
+
+  <text x="480" y="28" text-anchor="middle" font-size="14" font-weight="600" fill="#333">Anatomy of an agent contract — six sections, and the three lines reviewers forget</text>
+
+  <!-- Artifact panel -->
+  <rect x="24" y="48" width="448" height="372" fill="#f0f0f0" stroke="#ccc" rx="6"/>
+  <text x="40" y="72" font-size="11" font-weight="600" fill="#333">Agent: code-review-agent</text>
+  <line x1="36" y1="82" x2="460" y2="82" stroke="#ddd" stroke-width="1"/>
+
+  <text x="40" y="104" font-size="11" font-weight="600" fill="#1d5f8a">Purpose</text>
+  <text x="124" y="104" font-size="10" fill="#555">what it does and why it exists</text>
+
+  <text x="40" y="130" font-size="11" font-weight="600" fill="#1d5f8a">Inputs</text>
+  <text x="124" y="130" font-size="10" fill="#555">context layers · trigger · input schema</text>
+
+  <text x="40" y="156" font-size="11" font-weight="600" fill="#1d5f8a">Outputs</text>
+  <text x="124" y="156" font-size="10" fill="#555">primary output · side effects · schema</text>
+
+  <text x="40" y="182" font-size="11" font-weight="600" fill="#1d5f8a">Constraints</text>
+  <rect x="52" y="190" width="408" height="18" fill="#fde8e8" stroke="#c94a4a" rx="3"/>
+  <text x="60" y="203" font-size="10" fill="#8a1d1d">⚠ Cost ceiling — max spend per invocation</text>
+  <text x="60" y="226" font-size="10" fill="#555">▸ Latency budget · Quality threshold</text>
+  <rect x="52" y="234" width="408" height="18" fill="#fde8e8" stroke="#c94a4a" rx="3"/>
+  <text x="60" y="247" font-size="10" fill="#8a1d1d">⚠ Scope boundary — what the agent MUST NOT do</text>
+
+  <text x="40" y="276" font-size="11" font-weight="600" fill="#1d5f8a">Observability</text>
+  <text x="60" y="298" font-size="10" fill="#555">▸ Traces · Metrics</text>
+  <rect x="52" y="306" width="408" height="18" fill="#fde8e8" stroke="#c94a4a" rx="3"/>
+  <text x="60" y="319" font-size="10" fill="#8a1d1d">⚠ Alerts — what gets a human's attention</text>
+
+  <text x="40" y="348" font-size="11" font-weight="600" fill="#1d5f8a">Dependencies</text>
+  <text x="148" y="348" font-size="10" fill="#555">tools · models · upstream · downstream</text>
+
+  <text x="40" y="392" font-size="10" fill="#888">An agent is a component with a contract — same</text>
+  <text x="40" y="406" font-size="10" fill="#888">discipline as a microservice, harder consequences.</text>
+
+  <!-- Right: the two-lines headline -->
+  <rect x="500" y="56" width="436" height="58" fill="#f5e6d3" stroke="#c9956a" rx="4"/>
+  <text x="516" y="80" font-size="11" font-weight="600" fill="#7a4a1e">Two lines nobody writes — everybody regrets</text>
+  <text x="516" y="100" font-size="10" fill="#555">The cost ceiling and the scope boundary are the two most-omitted lines in review.</text>
+
+  <!-- leader + callout: cost ceiling -->
+  <circle cx="460" cy="199" r="2.5" fill="#c94a4a"/>
+  <line x1="460" y1="199" x2="500" y2="170" stroke="#c94a4a" stroke-width="1"/>
+  <rect x="500" y="144" width="436" height="40" fill="#ffffff" stroke="#e3b7b7" rx="4"/>
+  <text x="512" y="162" font-size="10" font-weight="600" fill="#8a1d1d">No cost ceiling</text>
+  <text x="512" y="178" font-size="10" fill="#555">no self-terminate — one run can bill $400 on a single PR</text>
+
+  <!-- leader + callout: scope boundary -->
+  <circle cx="460" cy="243" r="2.5" fill="#c94a4a"/>
+  <line x1="460" y1="243" x2="500" y2="222" stroke="#c94a4a" stroke-width="1"/>
+  <rect x="500" y="196" width="436" height="40" fill="#ffffff" stroke="#e3b7b7" rx="4"/>
+  <text x="512" y="214" font-size="10" font-weight="600" fill="#8a1d1d">No scope boundary</text>
+  <text x="512" y="230" font-size="10" fill="#555">the agent eventually does something irreversible</text>
+
+  <!-- leader + callout: alerts -->
+  <circle cx="460" cy="315" r="2.5" fill="#c94a4a"/>
+  <line x1="460" y1="315" x2="500" y2="270" stroke="#c94a4a" stroke-width="1"/>
+  <rect x="500" y="248" width="436" height="40" fill="#ffffff" stroke="#e3b7b7" rx="4"/>
+  <text x="512" y="266" font-size="10" font-weight="600" fill="#8a1d1d">No alerts</text>
+  <text x="512" y="282" font-size="10" fill="#555">nobody sees the failure until a user reports it</text>
+
+  <!-- human-owned note -->
+  <rect x="500" y="306" width="436" height="58" fill="#d4edd8" stroke="#4a9e58" rx="4"/>
+  <text x="516" y="328" font-size="11" font-weight="600" fill="#1e6b2a">Human decides / commits</text>
+  <text x="516" y="346" font-size="10" fill="#555">the scope boundary, the cost ceiling, and the conditions that</text>
+  <text x="516" y="360" font-size="10" fill="#555">page a human. AI drafts the schemas, telemetry, consumer list.</text>
+</svg>

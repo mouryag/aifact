@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 505" font-family="system-ui,sans-serif" font-size="12">
+  <rect width="720" height="505" fill="#fafafa" rx="8"/>
+  <defs>
+    <marker id="swvw--arrow" viewBox="0 0 8 6" refX="8" refY="3" markerWidth="4" markerHeight="3" orient="auto-start-reverse">
+      <path d="M0,0 L0,6 L8,3 z" fill="#999"/>
+    </marker>
+  </defs>
+
+  <text x="360" y="26" text-anchor="middle" font-size="14" font-weight="600" fill="#333">Two ways to ship an AI feature</text>
+
+  <!-- column headers -->
+  <rect x="30" y="42" width="310" height="30" fill="#c94a4a" rx="4"/>
+  <text x="185" y="62" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">The shortcut</text>
+  <rect x="380" y="42" width="310" height="30" fill="#4a9e58" rx="4"/>
+  <text x="535" y="62" text-anchor="middle" font-size="12.5" font-weight="600" fill="#ffffff">The workflow</text>
+
+  <!-- LEFT: shortcut (5 steps) -->
+  <rect x="40" y="84" width="290" height="54" fill="#fde8e8" stroke="#c94a4a" rx="4"/>
+  <text x="54" y="115" font-size="11" fill="#8a1d1d">Build the feature</text>
+
+  <rect x="40" y="148" width="290" height="54" fill="#fde8e8" stroke="#c94a4a" rx="4"/>
+  <text x="54" y="179" font-size="11" fill="#8a1d1d">Run it 3× on the inputs you have</text>
+
+  <rect x="40" y="212" width="290" height="54" fill="#fde8e8" stroke="#c94a4a" rx="4"/>
+  <text x="54" y="243" font-size="11" fill="#8a1d1d">Plausible answers — call it done</text>
+
+  <rect x="40" y="276" width="290" height="54" fill="#fde8e8" stroke="#c94a4a" rx="4"/>
+  <text x="54" y="307" font-size="11" fill="#8a1d1d">Ship</text>
+
+  <rect x="40" y="340" width="290" height="54" fill="#fde8e8" stroke="#c94a4a" rx="4"/>
+  <text x="54" y="362" font-size="11" fill="#8a1d1d">2 weeks later: a customer screenshots an</text>
+  <text x="54" y="379" font-size="11" fill="#8a1d1d">invented refund policy — a sprint lost to it</text>
+
+  <line x1="185" y1="138" x2="185" y2="146" stroke="#999" stroke-width="1.5" marker-end="url(#swvw--arrow)"/>
+  <line x1="185" y1="202" x2="185" y2="210" stroke="#999" stroke-width="1.5" marker-end="url(#swvw--arrow)"/>
+  <line x1="185" y1="266" x2="185" y2="274" stroke="#999" stroke-width="1.5" marker-end="url(#swvw--arrow)"/>
+  <line x1="185" y1="330" x2="185" y2="338" stroke="#999" stroke-width="1.5" marker-end="url(#swvw--arrow)"/>
+
+  <!-- RIGHT: workflow (7 steps) -->
+  <rect x="390" y="84" width="290" height="45" fill="#d4edd8" stroke="#4a9e58" rx="4"/>
+  <text x="404" y="103" font-size="10.5" fill="#1e6b2a">Version the rubric with the prompt</text>
+  <text x="404" y="119" font-size="10.5" fill="#1e6b2a">and threshold policy</text>
+
+  <rect x="390" y="142" width="290" height="45" fill="#d4edd8" stroke="#4a9e58" rx="4"/>
+  <text x="404" y="161" font-size="10.5" fill="#1e6b2a">Build the golden set: happy, edge,</text>
+  <text x="404" y="177" font-size="10.5" fill="#1e6b2a">adversarial, multilingual, sensitive</text>
+
+  <rect x="390" y="200" width="290" height="45" fill="#d4edd8" stroke="#4a9e58" rx="4"/>
+  <text x="404" y="219" font-size="10.5" fill="#1e6b2a">Calibrate the judge against</text>
+  <text x="404" y="235" font-size="10.5" fill="#1e6b2a">human-scored anchors</text>
+
+  <rect x="390" y="258" width="290" height="45" fill="#d4edd8" stroke="#4a9e58" rx="4"/>
+  <text x="404" y="277" font-size="10.5" fill="#1e6b2a">Run red-team log and bias</text>
+  <text x="404" y="293" font-size="10.5" fill="#1e6b2a">spot-check before release</text>
+
+  <rect x="390" y="316" width="290" height="45" fill="#d4edd8" stroke="#4a9e58" rx="4"/>
+  <text x="404" y="335" font-size="10.5" fill="#1e6b2a">Gate CI on pass thresholds,</text>
+  <text x="404" y="351" font-size="10.5" fill="#1e6b2a">retries, and escalation policy</text>
+
+  <rect x="390" y="374" width="290" height="45" fill="#d4edd8" stroke="#4a9e58" rx="4"/>
+  <text x="404" y="393" font-size="10.5" fill="#1e6b2a">Run drift monitor on sampled</text>
+  <text x="404" y="409" font-size="10.5" fill="#1e6b2a">live traffic</text>
+
+  <rect x="390" y="432" width="290" height="45" fill="#d4edd8" stroke="#4a9e58" rx="4"/>
+  <text x="404" y="451" font-size="10.5" fill="#1e6b2a">New complaint → golden-set entry</text>
+  <text x="404" y="467" font-size="10.5" fill="#1e6b2a">and rubric changelog</text>
+
+  <line x1="535" y1="129" x2="535" y2="140" stroke="#999" stroke-width="1.5" marker-end="url(#swvw--arrow)"/>
+  <line x1="535" y1="187" x2="535" y2="198" stroke="#999" stroke-width="1.5" marker-end="url(#swvw--arrow)"/>
+  <line x1="535" y1="245" x2="535" y2="256" stroke="#999" stroke-width="1.5" marker-end="url(#swvw--arrow)"/>
+  <line x1="535" y1="303" x2="535" y2="314" stroke="#999" stroke-width="1.5" marker-end="url(#swvw--arrow)"/>
+  <line x1="535" y1="361" x2="535" y2="372" stroke="#999" stroke-width="1.5" marker-end="url(#swvw--arrow)"/>
+  <line x1="535" y1="419" x2="535" y2="430" stroke="#999" stroke-width="1.5" marker-end="url(#swvw--arrow)"/>
+</svg>

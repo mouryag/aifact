@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 498" font-family="system-ui,sans-serif" font-size="12">
+  <rect width="680" height="498" fill="#fafafa" rx="8"/>
+
+  <!-- Title -->
+  <text x="340" y="26" text-anchor="middle" font-size="14" font-weight="600" fill="#333">Jobs-to-be-done - forces of progress and job story template</text>
+  <text x="340" y="44" text-anchor="middle" font-size="10" fill="#777">Interview evidence explains why a user moves from existing behaviour to new behaviour.</text>
+
+  <!-- Progress-driving forces -->
+  <rect x="40" y="70" width="600" height="82" fill="#eef8f0" stroke="#4a9e58" stroke-dasharray="5 4" rx="6"/>
+  <text x="340" y="92" text-anchor="middle" font-size="12" font-weight="600" fill="#1e6b2a">Progress-driving forces</text>
+  <rect x="62" y="106" width="260" height="32" fill="#d4edd8" stroke="#4a9e58" rx="4"/>
+  <text x="192" y="119" text-anchor="middle" font-size="11" font-weight="600" fill="#1e6b2a">Push of situation</text>
+  <text x="192" y="133" text-anchor="middle" font-size="9" fill="#1e6b2a">pain of the status quo</text>
+  <rect x="358" y="106" width="260" height="32" fill="#d4edd8" stroke="#4a9e58" rx="4"/>
+  <text x="488" y="119" text-anchor="middle" font-size="11" font-weight="600" fill="#1e6b2a">Pull of new idea</text>
+  <text x="488" y="133" text-anchor="middle" font-size="9" fill="#1e6b2a">appeal of the solution</text>
+
+  <!-- Behaviour spine -->
+  <line x1="128" y1="214" x2="306" y2="214" stroke="#bbb" stroke-width="1.5"/>
+  <line x1="374" y1="214" x2="552" y2="214" stroke="#bbb" stroke-width="1.5" marker-end="url(#arrowGray)"/>
+
+  <circle cx="110" cy="214" r="22" fill="#f0f0f0" stroke="#aaa"/>
+  <text x="110" y="219" text-anchor="middle" font-size="15" font-weight="600" fill="#555">A</text>
+  <text x="110" y="248" text-anchor="middle" font-size="11" font-weight="600" fill="#333">Existing behaviour</text>
+
+  <circle cx="340" cy="214" r="30" fill="#fff" stroke="#aaa"/>
+  <circle cx="340" cy="203" r="7" fill="#333"/>
+  <path d="M320 231 C320 214 360 214 360 231 Z" fill="#333"/>
+  <text x="340" y="258" text-anchor="middle" font-size="11" font-weight="600" fill="#333">User in context</text>
+
+  <circle cx="570" cy="214" r="22" fill="#eef8f0" stroke="#4a9e58"/>
+  <text x="570" y="219" text-anchor="middle" font-size="15" font-weight="600" fill="#1e6b2a">B</text>
+  <text x="570" y="248" text-anchor="middle" font-size="11" font-weight="600" fill="#333">New behaviour</text>
+
+  <!-- Progress-hindering forces -->
+  <rect x="40" y="288" width="600" height="82" fill="#fff8f0" stroke="#c9956a" stroke-dasharray="5 4" rx="6"/>
+  <text x="340" y="310" text-anchor="middle" font-size="12" font-weight="600" fill="#7a4a1e">Progress-hindering forces</text>
+  <rect x="62" y="324" width="260" height="32" fill="#f5e6d3" stroke="#c9956a" rx="4"/>
+  <text x="192" y="337" text-anchor="middle" font-size="11" font-weight="600" fill="#7a4a1e">Habit and allegiance</text>
+  <text x="192" y="351" text-anchor="middle" font-size="9" fill="#7a4a1e">comfort of routine</text>
+  <rect x="358" y="324" width="260" height="32" fill="#f5e6d3" stroke="#c9956a" rx="4"/>
+  <text x="488" y="337" text-anchor="middle" font-size="11" font-weight="600" fill="#7a4a1e">Anxiety of the new</text>
+  <text x="488" y="351" text-anchor="middle" font-size="9" fill="#7a4a1e">fear of switching</text>
+
+  <!-- Job story template -->
+  <rect x="94" y="396" width="492" height="78" fill="#fff" stroke="#ddd" rx="6"/>
+  <text x="114" y="418" font-size="12" font-weight="600" fill="#333">Job story</text>
+  <text x="114" y="440" font-size="11" fill="#333">When <tspan fill="#666">{condition or case}</tspan>, as a <tspan fill="#666">{type of user}</tspan>,</text>
+  <text x="114" y="458" font-size="11" fill="#333">I want <tspan fill="#666">{goal or action}</tspan>, so that <tspan fill="#666">{benefit I gain}</tspan>.</text>
+
+  <defs>
+    <marker id="arrowGray" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#bbb"/>
+    </marker>
+  </defs>
+</svg>
